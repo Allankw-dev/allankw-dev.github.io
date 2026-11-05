@@ -2,17 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Allan Kamau — Full-Stack &amp; Systems Developer</title>
-<meta name="description" content="Allan Kamau — full-stack developer building and deploying AI-powered platforms and database systems.">
-<meta property="og:title" content="Allan Kamau — Full-Stack & Systems Developer">
-<meta property="og:description" content="I design, build, and deploy production systems end to end — from API and database architecture to cloud infrastructure.">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305060d'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%234dd8ff'/%3E%3Cellipse cx='16' cy='16' rx='13' ry='5.5' fill='none' stroke='%23a56bff' stroke-width='1.6' transform='rotate(-25 16 16)'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allan Kamau — Full-Stack Developer in Nairobi</title>
+<meta name="description" content="Allan Kamau is a full-stack developer in Nairobi building and deploying AI-powered platforms, APIs and database systems.">
+<meta property="og:title" content="Allan Kamau — Full-Stack Developer in Nairobi">
+<meta property="og:description" content="I design, build, and deploy production systems end to end, from API and database to cloud.">
+<meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Exo+2:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#070707;--s1:#0f0f0f;--s2:#151515;--line:#1f1f1f;--text:#f5f5f5;--mute:#8d8d8d;--g:#2cf04e;--f:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;--script:'Caveat','Segoe Script',cursive}
 [hidden]{display:none!important}
@@ -143,6 +141,8 @@ h2{font-weight:800;font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spac
 .fm textarea{min-height:96px;resize:vertical}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .fm .btn{width:100%;justify-content:center}
+.fm .alt.ok{color:#2cf04e}.fm .alt.bad{color:#ff8a7a}.fm .btn:disabled{opacity:.6;cursor:wait}
+.fm .alt{font-size:12px;color:#999;text-align:center;margin:14px 0 0}.fm .alt a{text-decoration:underline}
 .fm .b{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:6px}
 @media(max-width:860px){.ct{grid-template-columns:1fr}}
 footer{padding:24px 0 48px;text-align:center;font-size:13px;color:#666}
@@ -163,284 +163,97 @@ dialog.pic{background:none;border:0;width:min(980px,94vw);overflow:visible}dialo
 </style>
 </head>
 <body>
+<div id="bar"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav><div class="pill">
+<a class="logo" href="#top">Allan Kamau<b> /&gt;</b></a>
+<ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#process">Process</a></li></ul>
+<a class="dark" href="#contact">Work with me</a>
+</div></nav>
 
-<nav>
-  <div class="logo">&lt;<span>AK</span>/&gt;</div>
-  <div class="nav-links" id="navLinks">
-    <a href="#about" data-nav="about">about</a>
-    <a href="#education" data-nav="education">education</a>
-    <a href="#projects" data-nav="projects">projects</a>
-    <a href="#skills" data-nav="skills">skills</a>
-    <a href="#contact" data-nav="contact">contact</a>
-  </div>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<header class="w hero" id="top">
+<div>
+<div class="badge"><i></i>Open to entry-level roles, internships and freelance work, remote or in Nairobi</div>
+<p class="who">Allan Kamau, full-stack developer in Nairobi, Kenya</p>
+<h1>I build software that <em>stays up</em> in production.</h1>
+<p class="lede">I'm a Computer Science student who designs the <b>API and database</b>, then deploys it myself. That includes a <b>school fee system</b>, an <b>AI hiring platform</b>, and a database API running on <b>Oracle Cloud</b>.</p>
+<div class="cta"><a class="btn g" href="#contact">Start a project</a><a class="btn" href="#work">See my work</a><a class="btn" href="https://github.com/Allankw-dev" rel="noopener">GitHub</a><a class="btn cvl" href="Allan-Kamau-CV.pdf" download hidden>Download CV</a><a class="btn lil" href="#" rel="noopener" hidden>LinkedIn</a></div>
+<div class="meta"><span>Nairobi, Kenya</span><span>Computer Science, class of 2027</span><span>github.com/Allankw-dev</span></div>
+</div>
+<div class="card">
+<div class="toast"><b>Live now:</b> Ledgr on Vercel</div>
+<div class="me"><div class="av">AK</div><div><b>Allan Kamau</b><span>Full-stack developer, backend focus</span></div></div>
+<div class="rw">Recent work</div>
+<div class="row"><div class="ic">Lg</div><div><b>Ledgr</b><small>School fee management</small></div><span class="st">Live</span></div>
+<div class="row"><div class="ic">AI</div><div><b>AI Hiring Platform</b><small>FastAPI, Streamlit, Supabase</small></div><span class="st">Live</span></div>
+<div class="row"><div class="ic">DB</div><div><b>Power Consumption API</b><small>Express, PostgreSQL, OCI</small></div><span class="st">Live</span></div>
+<div class="cf"><span>FastAPI, React, PostgreSQL</span><a href="#work">View work</a></div>
+</div>
+</header>
 
-<section class="hero">
-  <div class="hero-kicker" id="bootline">initializing profile<span class="cursor"></span></div>
-  <h1>Allan Kamau</h1>
-  <div class="role">Full-Stack Developer &amp; Systems Builder</div>
-  <p class="tagline">I design, build, and deploy production systems end to end — from API and database architecture to cloud infrastructure — currently studying Computer Science in Kenya.</p>
-  <div class="hero-cta">
-    <a href="#projects" class="btn btn-primary">View deployed projects →</a>
-    <a href="#contact" class="btn btn-ghost">Get in touch</a>
-  </div>
-  <div class="scroll-hint"><div class="line"></div>scroll</div>
-</section>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
 
-<section id="about">
-  <div class="about-grid">
-    <div class="about-text">
-      <div class="eyebrow">about</div>
-      <h2 style="margin-bottom:24px; font-size:clamp(1.6rem,3.5vw,2.2rem);">I like taking software all the way to production.</h2>
-      <p>I'm a Computer Science student who builds full-stack products independently alongside coursework — not just prototypes, but systems that stay up. That means writing the API, designing the schema, and also configuring the VCN, the security lists, and the process manager that keeps it running.</p>
-      <p>My recent work spans an <strong>AI-powered hiring platform</strong> built on FastAPI and Supabase, and a <strong>relational database + CRUD API</strong> deployed on Oracle Cloud Infrastructure for a household energy consumption dataset. Both taught me the same lesson: the interesting bugs live at the boundary between your code and the infrastructure it runs on.</p>
-      <p>Outside of shipping projects, I'm active on <strong>GitHub</strong>, documenting builds and deployment runbooks as I go.</p>
-    </div>
-    <div class="stack-panel">
-      <div class="stack-panel-head">
-        <span>~/allan/focus.json</span>
-        <div class="dot-row"><span></span><span></span><span></span></div>
-      </div>
-      <div class="stack-panel-body">
-        <div class="stack-row"><span>backend</span><span>FastAPI · Node/Express</span></div>
-        <div class="stack-row"><span>database</span><span>PostgreSQL · Supabase</span></div>
-        <div class="stack-row"><span>frontend</span><span>Streamlit · React</span></div>
-        <div class="stack-row"><span>cloud</span><span>OCI · Render</span></div>
-        <div class="stack-row"><span>process</span><span>pm2 · systemd</span></div>
-        <div class="stack-row"><span>currently</span><span>Advanced DB Systems</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+<main>
+<section id="about"><div class="w">
+<div class="k">About me</div>
+<h2>Software that goes all the way to <em>production</em>.</h2>
+<div class="abt">
+<div>
+<p>I've been building full-stack products on my own alongside my degree, and I care about the parts that usually get skipped: rate limiting, secrets, deployment, and what happens when the free tier cuts you off.</p>
+<p>My biggest builds are <b>Ledgr</b> for school fee management, an <b>AI-powered hiring platform</b>, and a <b>database and API on Oracle Cloud</b> that I led for a university group project. I write the code, design the schema, and configure the network it runs on.</p>
+<p>If you need a developer who can turn an idea into something people rely on, I'm open to internships, freelance projects, and collaboration, <b>remote or in Nairobi</b>.</p>
+</div>
+<div class="stats">
+<div class="stat l"><b data-k="public_repos">–</b><span>Public repositories on GitHub</span></div>
+<div class="stat"><b data-k="followers">–</b><span>GitHub followers</span></div>
+<div class="stat l"><b data-n="3">–</b><span>Systems deployed and live</span></div>
+<div class="stat"><b>2027</b><span>Expected graduation, Computer Science</span></div>
+</div></div>
+</div></section>
 
-<section id="education">
-  <div class="section-head">
-    <div class="eyebrow">education</div>
-    <h2>Computer Science, in progress</h2>
-    <p>Coursework that's directly shaped how I build — from data modeling to systems that survive contact with the cloud.</p>
-  </div>
-  <div class="edu-grid">
-    <div class="edu-card" data-edu="db" tabindex="0" role="button" aria-haspopup="dialog">
-      <div class="edu-tag">BCS 4103</div>
-      <h3>Advanced Database Systems</h3>
-      <p>Led a group project from schema design through OCI deployment — relational modeling, triggers, stored procedures, and a live CRUD API serving real energy-consumption data.</p>
-      <span class="expand-hint">click for details →</span>
-    </div>
-    <div class="edu-card" data-edu="java" tabindex="0" role="button" aria-haspopup="dialog">
-      <div class="edu-tag">BCS 3101 / 3107</div>
-      <h3>Java &amp; Software Engineering</h3>
-      <p>Collections, class design patterns, and testing fundamentals — decision trees, state diagrams, and structured test-case design for real-world systems.</p>
-      <span class="expand-hint">click for details →</span>
-    </div>
-  </div>
-</section>
+<section id="services"><div class="w">
+<div class="k">What I can do for you</div>
+<h2>From idea to a product people <em>use</em>.</h2>
+<div class="svc">
+<div class="card"><div class="ic">&lt;/&gt;</div><h3>Web applications</h3><p>Dashboards and portals in React and Streamlit with real authentication and roles.</p><small>Example: Ledgr admin app</small></div>
+<div class="card"><div class="ic">API</div><h3>APIs and backends</h3><p>FastAPI and Express services with rate limiting, input sanitization, and JWT auth.</p><small>Example: hiring platform API</small></div>
+<div class="card"><div class="ic">DB</div><h3>Databases</h3><p>PostgreSQL schema design, triggers, stored procedures, and row-level security.</p><small>Example: power consumption schema</small></div>
+<div class="card"><div class="ic">AI</div><h3>Deployment and AI</h3><p>Cloud setup on OCI, Render, and Vercel, plus AI assistants wired into real workflows.</p><small>Example: the Hira assistant</small></div>
+</div></div></section>
 
-<section id="projects">
-  <div class="section-head">
-    <div class="eyebrow">projects</div>
-    <h2>Deployed systems</h2>
-    <p>Two production builds, end to end — architecture, API, and the cloud infrastructure underneath them.</p>
-  </div>
+<section id="work"><div class="w">
+<div class="k">Selected work</div>
+<h2>Things I've built and <em>shipped</em>.</h2>
+<div class="card feat" data-p="ledgr" tabindex="0" role="button" aria-label="Open Ledgr case study">
+<div><span class="live">Live on Vercel</span><h3>Ledgr</h3>
+<p>A school fee management system. Admins track collections, outstanding balances, and overdue invoices on one dashboard, manage students and guardians, and send fee reminders by email and SMS.</p>
+<div class="tags"><i>React</i><i>TypeScript</i><i>SQLAlchemy</i><i>Supabase</i><i>Row-level security</i></div>
+<a class="btn g" href="https://ledgr-azure.vercel.app" rel="noopener">Open the live app</a></div>
+<div class="shot"><div class="bar"><i></i><i></i><i></i><span>ledgr-azure.vercel.app/dashboard</span></div><img src="images/ledgr-dashboard.jpg" alt="Ledgr admin dashboard showing fees collected, outstanding balances, a collection goal gauge, a collection overview chart, recent activity, and school contacts" width="1600" height="815" loading="lazy"></div>
+</div>
+<div class="grid">
+<button class="pc" data-p="hira"><div class="t"><span>Live on Render</span><span>Personal project</span></div><h3>AI Hiring Platform</h3><p>Recruiters post jobs and candidates upload resumes, which are ranked with TF-IDF and cosine similarity.</p><div class="tags"><i>FastAPI</i><i>Streamlit</i><i>scikit-learn</i></div></button>
+<button class="pc" data-p="power"><div class="t"><span>Live on OCI</span><span>Group project lead</span></div><h3>Power Consumption DB and API</h3><p>A relational database and CRUD API on household energy data, on a hand-built cloud network.</p><div class="tags"><i>Node.js</i><i>PostgreSQL</i><i>pm2</i></div></button>
+<a class="pc" href="#contact"><div class="t"><span>Next project</span></div><h3>Have something in mind?</h3><p>Tell me what you want to build. I'll come back with a plan and a timeline.</p><div class="tags"><i>Start a project</i></div></a>
+</div>
+<div class="more" id="repos"></div>
+</div></section>
 
-  <div class="projects">
-
-    <div class="proj-card" data-project="hiring" tabindex="0" role="button" aria-haspopup="dialog">
-      <div class="proj-top">
-        <div>
-          <h3>AI Hiring Platform</h3>
-          <div class="proj-role">FastAPI backend · Streamlit frontend · Supabase</div>
-        </div>
-        <div class="proj-status"><span class="pulse"></span>live on render</div>
-      </div>
-      <p class="proj-desc">An AI-assisted hiring platform with authentication, rate-limited endpoints, and a Deep Space–themed UI. Hardened for production with environment-scoped secrets, restricted CORS, input sanitization, and an async email flow that switched from blocked SMTP to the Resend HTTP API when the free-tier host cut off outbound port 25.</p>
-      <div class="proj-meta">
-        <div>database<span>Supabase PostgreSQL</span></div>
-        <div>auth &amp; security<span>bcrypt · slowapi rate limiting</span></div>
-        <div>email<span>Resend API + BackgroundTasks</span></div>
-        <div>monitoring<span>UptimeRobot health checks</span></div>
-      </div>
-      <div class="badges">
-        <span class="badge">FastAPI</span>
-        <span class="badge">Streamlit</span>
-        <span class="badge">PostgreSQL</span>
-        <span class="badge">Render</span>
-        <span class="badge">bleach</span>
-      </div>
-      <div class="proj-links">
-        <a href="https://github.com/Allankw-dev" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on GitHub →</a>
-        <span class="expand-hint">click card for details →</span>
-      </div>
-    </div>
-
-    <div class="proj-card" data-project="power" tabindex="0" role="button" aria-haspopup="dialog">
-      <div class="proj-top">
-        <div>
-          <h3>Power Consumption DB &amp; API</h3>
-          <div class="proj-role">Node.js / Express · PostgreSQL · Oracle Cloud Infrastructure</div>
-        </div>
-        <div class="proj-status"><span class="pulse"></span>live on OCI</div>
-      </div>
-      <p class="proj-desc">A relational database and CRUD API built on the UCI Individual Household Electric Power Consumption dataset, for an Advanced Database Systems group project I led. Designed the schema across four related tables, wrote triggers and stored procedures, and deployed the full stack on a hand-provisioned OCI VCN — including catching a real data-quality bug in the source dataset's date formatting.</p>
-      <div class="proj-meta">
-        <div>schema<span>metering_zones · readings · daily_summary</span></div>
-        <div>logic<span>3 triggers · 4 stored procedures</span></div>
-        <div>infra<span>VCN · private-subnet PostgreSQL</span></div>
-        <div>process<span>pm2 on Oracle Linux</span></div>
-      </div>
-      <div class="badges">
-        <span class="badge">Express</span>
-        <span class="badge">PostgreSQL</span>
-        <span class="badge">OCI</span>
-        <span class="badge">Postman</span>
-        <span class="badge">pm2</span>
-      </div>
-      <div class="proj-links">
-        <a href="https://github.com/Allankw-dev/power-consumption-db-api" target="_blank" rel="noopener" onclick="event.stopPropagation()">View on GitHub →</a>
-        <span class="expand-hint">click card for details →</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section id="skills">
-  <div class="section-head">
-    <div class="eyebrow">skills</div>
-    <h2>Working stack</h2>
-  </div>
-  <div class="skills-grid">
-    <div class="skill-cat">
-      <div class="cat-label">Backend</div>
-      <ul>
-        <li>Python · FastAPI</li>
-        <li>Node.js · Express</li>
-        <li>REST API design</li>
-        <li>Java</li>
-      </ul>
-    </div>
-    <div class="skill-cat">
-      <div class="cat-label">Data</div>
-      <ul>
-        <li>PostgreSQL</li>
-        <li>MongoDB</li>
-        <li>Schema &amp; query design</li>
-        <li>Supabase</li>
-      </ul>
-    </div>
-    <div class="skill-cat">
-      <div class="cat-label">Frontend</div>
-      <ul>
-        <li>React</li>
-        <li>Streamlit</li>
-        <li>HTML / CSS / JS</li>
-      </ul>
-    </div>
-    <div class="skill-cat">
-      <div class="cat-label">Cloud &amp; DevOps</div>
-      <ul>
-        <li>Oracle Cloud Infrastructure</li>
-        <li>Render</li>
-        <li>pm2 / process management</li>
-        <li>Git &amp; GitHub workflows</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="contact-panel">
-    <div class="eyebrow" style="justify-content:center;">contact</div>
-    <h2>Let's build something.</h2>
-    <p>Open to internships, freelance work, and collaboration on interesting full-stack or AI projects.</p>
-    <div class="contact-links">
-      <a href="https://github.com/Allankw-dev" target="_blank" rel="noopener" class="btn btn-primary">GitHub ↗</a>
-      <a href="https://ko-fi.com/allankamau" target="_blank" rel="noopener" class="btn btn-ghost">Ko-fi ↗</a>
-      <a href="https://wa.me/254742996794" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp ↗</a>
-      <a href="mailto:allankamau517@gmail.com" class="btn btn-ghost">Email me</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  © 2026 Allan Kamau — built with intent, deployed with care.
-</footer>
-
-<script>
-  // simple boot-line typing effect for the hero kicker
-  (function(){
-    var el = document.getElementById('bootline');
-    var lines = ['initializing profile...', 'loading stack: FastAPI · React · PostgreSQL · OCI', 'status: ready'];
-    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if(reduceMotion){ el.innerHTML = 'status: ready<span class="cursor"></span>'; return; }
-    var i = 0;
-    function showNext(){
-      if(i >= lines.length) return;
-      el.innerHTML = lines[i] + '<span class="cursor"></span>';
-      i++;
-      setTimeout(showNext, 1400);
-    }
-    showNext();
-  })();
-
-  // mobile nav toggle
-  (function(){
-    var toggle = document.getElementById('navToggle');
-    var links = document.getElementById('navLinks');
-    toggle.addEventListener('click', function(){
-      var open = links.classList.toggle('open');
-      toggle.classList.toggle('open', open);
-      toggle.setAttribute('aria-expanded', open);
-    });
-    links.querySelectorAll('a').forEach(function(a){
-      a.addEventListener('click', function(){
-        links.classList.remove('open');
-        toggle.classList.remove('open');
-        toggle.setAttribute('aria-expanded', false);
-      });
-    });
-  })();
-
-  // scroll-reveal for sections and cards
-  (function(){
-    var targets = document.querySelectorAll('.section-head, .edu-card, .proj-card, .skill-cat, .stack-panel, .contact-panel');
-    targets.forEach(function(el){ el.classList.add('reveal'); });
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if(entry.isIntersecting){
-          entry.target.classList.add('visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold:0.15 });
-    targets.forEach(function(el){ io.observe(el); });
-  })();
-
-  // scroll-spy for nav active state
-  (function(){
-    var sections = document.querySelectorAll('section[id]');
-    var navLinks = document.querySelectorAll('.nav-links a');
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if(entry.isIntersecting){
-          var id = entry.target.getAttribute('id');
-          navLinks.forEach(function(a){
-            a.classList.toggle('active', a.dataset.nav === id);
-          });
-        }
-      });
-    }, { rootMargin:'-45% 0px -50% 0px' });
-    sections.forEach(function(s){ io.observe(s); });
-  })();
-</script>
-
-<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal">
-    <button class="modal-close" id="modalClose" aria-label="Close details">✕</button>
-    <div id="modalBody"></div>
-  </div>
+<section id="experience"><div class="w">
+<div class="k">Experience</div>
+<h2>Where I've been putting in the <em>work</em>.</h2>
+<div class="tl">
+<div class="job"><div class="t"><h3>Independent full-stack developer</h3><span>Ongoing</span></div><small>Nairobi, Kenya, remote</small>
+<ul><li>Built and deployed an AI hiring platform, Ledgr, and an OCI-hosted database API.</li><li>Secured services with JWT auth, bcrypt, rate limiting, and input sanitization.</li><li>Diagnosed hosting limits such as blocked SMTP ports and out-of-memory kills, then fixed them.</li></ul></div>
+<div class="job"><div class="t"><h3>Project lead, Advanced Database Systems</h3><span>BCS 4103</span></div><small>University group project</small>
+<ul><li>Led schema design, triggers, stored procedures, and a live Express API.</li><li>Delivered a technical report, deployment runbook, and Postman collection.</li></ul></div>
+<div class="job"><div class="t"><h3>Computer Science student</h3><span>Class of 2027</span></div><small>Kenya</small>
+<ul><li>Coursework in advanced database systems, software testing, and Java OOP.</li><li>Google Developers AI Programme Certificate and Python Certification.</li><li>Attended a software engineering session at Microsoft's Nairobi office.</li></ul></div>
+</div>
+<div class="gal">
+<button data-img="images/microsoft-lobby.jpg"><img src="images/microsoft-lobby.jpg" alt="Microsoft office lobby in Nairobi with a woven wooden installation" loading="lazy"></button>
+<button data-img="images/microsoft-session.jpg"><img src="images/microsoft-session.jpg" alt="Slide titled Software Engineering in a nutshell" loading="lazy"></button>
+<button data-img="images/microsoft-lounge.jpg"><img src="images/microsoft-lounge.jpg" alt="Developers talking in a lounge area" loading="lazy"></button>
 </div>
 </div></section>
 
@@ -494,128 +307,6 @@ dialog.pic{background:none;border:0;width:min(980px,94vw);overflow:visible}dialo
 <dialog id="pic" class="pic"><img alt=""></dialog>
 
 <script>
-  var CASE_STUDIES = {
-    hiring: {
-      eyebrow: 'ai hiring platform',
-      title: 'AI Hiring Platform',
-      overview: 'A hiring platform combining a FastAPI backend, a Streamlit frontend, and Supabase PostgreSQL — rebuilt with a "Deep Space Neon Glow" visual identity and hardened for real production traffic on Render\'s free tier.',
-      challenges: [
-        '<strong>Blocked outbound SMTP:</strong> the forgot-password flow initially used SMTP, which Render\'s free tier blocks. Rebuilt the email flow around the Resend HTTP API, dispatched asynchronously through FastAPI\'s BackgroundTasks so requests stayed fast.',
-        '<strong>IPv6 connection failures:</strong> Supabase\'s direct connection string failed intermittently on Render\'s network. Switched to Supabase\'s session pooler URL to resolve it.',
-        '<strong>Health checks reporting false downtime:</strong> UptimeRobot was pinging the root route and getting 405s. Added a dedicated /health route supporting GET and HEAD.',
-        '<strong>Hardening for production:</strong> moved SECRET_KEY to environment variables, restricted CORS to the deployed Streamlit URL, added slowapi rate limiting, sanitized all user input with bleach, and pinned bcrypt to 4.0.1 to avoid a breaking version conflict.'
-      ],
-      stack: ['FastAPI', 'Streamlit', 'Supabase PostgreSQL', 'Render', 'Resend API', 'slowapi', 'bleach'],
-      link: { href: 'https://github.com/Allankw-dev', label: 'View on GitHub' }
-    },
-    power: {
-      eyebrow: 'power consumption db & api',
-      title: 'Power Consumption DB & API',
-      overview: 'A full relational database and CRUD API built for BCS 4103 (Advanced Database Systems) on the UCI Individual Household Electric Power Consumption dataset — designed, built, and deployed end to end on Oracle Cloud Infrastructure.',
-      challenges: [
-        '<strong>Out-of-memory kills on a 498MB instance:</strong> the free-tier OCI compute instance couldn\'t handle the Node.js install and build. Fixed by adding swap space and using nvm to manage the Node version.',
-        '<strong>A stray period breaking the whole schema:</strong> a single misplaced character, introduced via VS Code\'s screen reader mode, silently broke the SQL file. Traced it line by line to find it.',
-        '<strong>An "@" symbol in the DB password:</strong> broke the PostgreSQL connection string parsing until properly URL-encoded.',
-        '<strong>SSL certificate chain conflicts</strong> between the app and the managed PostgreSQL instance, resolved by aligning the CA chain configuration.',
-        '<strong>Port 3000 unreachable</strong> despite the app running — required opening the port at both the OCI security list level and the instance\'s firewalld rules.',
-        '<strong>Real data quality bug found in the wild:</strong> the UCI source file used unpadded date formats, which silently corrupted date parsing until caught and fixed in the ETL step.'
-      ],
-      stack: ['Node.js', 'Express', 'PostgreSQL', 'Oracle Cloud Infrastructure', 'pm2', 'Postman'],
-      link: { href: 'https://github.com/Allankw-dev/power-consumption-db-api', label: 'View on GitHub' }
-    }
-  };
-
-  var EDU_DETAILS = {
-    db: {
-      eyebrow: 'bcs 4103',
-      title: 'Advanced Database Systems',
-      overview: 'Group project led end to end: relational schema design, business logic inside the database, and a full cloud deployment — treated as a real system, not just a submission.',
-      challenges: [
-        '<strong>Schema:</strong> four related tables — metering_zones, readings, sub_metering_readings, daily_summary — modeling the UCI household power dataset.',
-        '<strong>Logic:</strong> three triggers and four stored procedures handling data integrity and aggregation directly in PostgreSQL.',
-        '<strong>API:</strong> a Node.js/Express CRUD layer running under pm2 on an Oracle Linux compute instance.',
-        '<strong>Deployment:</strong> a hand-provisioned OCI VCN (10.0.0.0/16) with the database in a private subnet and the API host exposed publicly.',
-        '<strong>Deliverables:</strong> a technical report, Postman collection, and a full OCI deployment runbook.'
-      ],
-      stack: ['PostgreSQL', 'Node.js', 'Express', 'OCI', 'pm2'],
-      link: { href: 'https://github.com/Allankw-dev/power-consumption-db-api', label: 'View project on GitHub' }
-    },
-    java: {
-      eyebrow: 'bcs 3101 / 3107',
-      title: 'Java & Software Engineering',
-      overview: 'Coursework spanning core Java fundamentals and software engineering practice — from language internals to structured test design.',
-      challenges: [
-        '<strong>Collections:</strong> hands-on labs across the List, Set, and Queue interfaces and their implementations.',
-        '<strong>Advanced class features:</strong> inner classes, anonymous classes, and static nested classes.',
-        '<strong>Software testing:</strong> built a decision tree for printer troubleshooting, a state diagram for a flight-reservation login flow, and 13 structured test cases for a patient registration system.'
-      ],
-      stack: ['Java', 'Graphviz', 'Test Design'],
-      link: null
-    }
-  };
-
-  function renderModal(data){
-    var linkHtml = data.link
-      ? '<div class="modal-section"><a href="' + data.link.href + '" target="_blank" rel="noopener" class="btn btn-primary" style="display:inline-flex;">' + data.link.label + ' →</a></div>'
-      : '';
-    var body = document.getElementById('modalBody');
-    body.innerHTML =
-      '<div class="eyebrow">' + data.eyebrow + '</div>' +
-      '<h3 id="modalTitle">' + data.title + '</h3>' +
-      '<div class="modal-section"><h4>Overview</h4><p>' + data.overview + '</p></div>' +
-      '<div class="modal-section"><h4>Obstacles &amp; how they were solved</h4><ul class="modal-list">' +
-        data.challenges.map(function(c){ return '<li>' + c + '</li>'; }).join('') +
-      '</ul></div>' +
-      '<div class="modal-section"><h4>Stack</h4><div class="badges">' +
-        data.stack.map(function(s){ return '<span class="badge">' + s + '</span>'; }).join('') +
-      '</div></div>' +
-      linkHtml;
-  }
-
-  (function(){
-    var overlay = document.getElementById('modalOverlay');
-    var closeBtn = document.getElementById('modalClose');
-    var lastFocused = null;
-
-    function openModal(data){
-      lastFocused = document.activeElement;
-      renderModal(data);
-      overlay.classList.add('open');
-      closeBtn.focus();
-      document.body.style.overflow = 'hidden';
-    }
-    function closeModal(){
-      overlay.classList.remove('open');
-      document.body.style.overflow = '';
-      if(lastFocused) lastFocused.focus();
-    }
-
-    document.querySelectorAll('[data-project]').forEach(function(card){
-      var key = card.getAttribute('data-project');
-      function trigger(e){
-        if(e.target.closest('a')) return; // let GitHub links work normally
-        openModal(CASE_STUDIES[key]);
-      }
-      card.addEventListener('click', trigger);
-      card.addEventListener('keydown', function(e){
-        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openModal(CASE_STUDIES[key]); }
-      });
-    });
-
-    document.querySelectorAll('[data-edu]').forEach(function(card){
-      var key = card.getAttribute('data-edu');
-      card.addEventListener('click', function(){ openModal(EDU_DETAILS[key]); });
-      card.addEventListener('keydown', function(e){
-        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openModal(EDU_DETAILS[key]); }
-      });
-    });
-
-    closeBtn.addEventListener('click', closeModal);
-    overlay.addEventListener('click', function(e){ if(e.target === overlay) closeModal(); });
-    document.addEventListener('keydown', function(e){
-      if(e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
-    });
-  })();
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 $('#mq').innerHTML=[...Array(2)].map(()=>['Python','FastAPI','Node.js','Express','React','TypeScript','PostgreSQL','Supabase','Oracle Cloud','Render','Vercel','pm2','Streamlit','Java','Git'].map(x=>`<span>${x}</span>`).join('')).join('');
 const P={
@@ -682,6 +373,5 @@ $('#gm').onclick=e=>{e.preventDefault();window.open('https://mail.google.com/mai
 $('#mt').onclick=e=>{e.preventDefault();location.href='mailto:'+TO+'?subject='+encodeURIComponent(sub())+'&body='+encodeURIComponent(msg())};
 $('#sw').onclick=()=>window.open('https://wa.me/254742996794?text='+encodeURIComponent(msg()),'_blank','noopener');
 </script>
-
 </body>
 </html>
