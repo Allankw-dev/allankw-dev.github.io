@@ -296,7 +296,7 @@ dialog.pic{background:none;border:0;width:min(980px,94vw);overflow:visible}dialo
 <article class="feat">
 <div><span class="chip"><span class="dot"></span>Live on Vercel</span><h3>Ledgr</h3>
 <p>A school fee management system. Admins track collections, outstanding balances, and overdue invoices on one dashboard, manage students and guardians, and send fee reminders by email and SMS.</p>
-<div class="tags"><i>React</i><i>TypeScript</i><i>SQLAlchemy</i><i>Supabase</i><i>Row-level security</i></div>
+<div class="tags"><i>React</i><i>TypeScript</i><i>SQLAlchemy</i><i>Supabase</i><i>Row-level security</i><i>M-Pesa Daraja</i></div>
 <div class="cta"><a class="btn a" href="https://ledgr-azure.vercel.app" rel="noopener">Open the live app</a><button class="btn" data-p="ledgr">Read the case study</button></div></div>
 <div class="shot"><div class="bar"><i></i><i></i><i></i><span>ledgr-azure.vercel.app/dashboard</span></div><img src="images/ledgr-dashboard.jpg" alt="Ledgr admin dashboard showing fees collected, outstanding balances, a collection goal gauge, a collection overview chart, recent activity, and school contacts" width="1600" height="815" loading="lazy"></div>
 </article>
@@ -353,7 +353,7 @@ dialog.pic{background:none;border:0;width:min(980px,94vw);overflow:visible}dialo
 <div><h3>Frontend</h3><div class="tags"><i>React</i><i>Next.js</i><i>Vite</i><i>Streamlit</i></div></div>
 <div><h3>Data</h3><div class="tags"><i>PostgreSQL</i><i>MySQL</i><i>SQL Server</i><i>Supabase</i><i>SQLAlchemy</i><i>Triggers and stored procedures</i><i>Row-level security</i></div></div>
 <div><h3>Cloud and tools</h3><div class="tags"><i>Oracle Cloud</i><i>AWS Fundamentals</i><i>Render</i><i>Vercel</i><i>Docker (basic)</i><i>Linux CLI</i><i>CI/CD basics</i><i>pm2</i><i>Git</i><i>Postman</i></div></div>
-<div><h3>Integrations</h3><div class="tags"><i>Gemini API</i><i>Africa's Talking SMS</i><i>SMTP email</i><i>M-Pesa Daraja (planned)</i></div></div>
+<div><h3>Integrations</h3><div class="tags"><i>Gemini API</i><i>Africa's Talking SMS</i><i>SMTP email</i><i>M-Pesa Daraja</i></div></div>
 </div></div></section>
 
 <section id="contact"><div class="w"><div class="ct">
@@ -389,7 +389,7 @@ hira:{t:'AI Hiring Platform',s:'A full-stack hiring system built independently: 
 b:['Automated resume ranking with TF-IDF and cosine similarity in scikit-learn, plus shortlist and reject flows','23 registered users, with recruiters posting jobs and a dashboard tracking applicants','Hira, an AI recruiting assistant on the Gemini API','JWT auth, role-based access control, bcrypt hashing, slowapi rate limiting, bleach sanitization, restricted CORS','Neural-network animated homepage and a city-skyline sign-in page'],
 f:['Production emails failed on Render, so I moved to the Resend API and then to FastAPI background tasks to stop frontend timeouts','Application scores were not saving, which I traced and fixed in the database layer','Rotated credentials and moved secrets into environment-scoped configuration'],l:'https://ai-powered-hiring-system.streamlit.app',n:'Open the live app'},
 ledgr:{t:'Ledgr',s:'A school fee management system covering students, guardians, invoices, fee structures, payment plans, and terms.',
-b:['React, Vite, and TypeScript frontend on Vercel with a JWT-secured API, tested with 9 students, 18 invoices, and 33 payments','SQLAlchemy on Supabase PostgreSQL with row-level security','Fee reminders by email and by SMS through Africa’s Talking','Roadmap: M-Pesa payments and an AI assistant'],
+b:['React, Vite, and TypeScript frontend on Vercel with a JWT-secured API, tested with 9 students, 18 invoices, and 33 payments','SQLAlchemy on Supabase PostgreSQL with row-level security','Fee reminders by email and by SMS through Africa’s Talking','M-Pesa payments through the Daraja API, with STK Push prompts on the parent’s phone','Roadmap: an AI assistant'],
 f:['Split database access into a migration role and a restricted request role, so the app never runs with table-owner rights'],l:'https://ledgr-azure.vercel.app',n:'Open the live app'},
 power:{t:'Power Consumption DB and API',s:'BCS 4103 group project. I led it from schema design to a full Oracle Cloud deployment.',
 b:['Four related tables, three triggers, and four stored procedures','Node.js and Express API under pm2 on Oracle Linux, with PostgreSQL in a private subnet','Technical report, deployment runbook, and Postman collection on the live URL'],
